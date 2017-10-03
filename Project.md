@@ -18,7 +18,7 @@ The homepage of the application contains health, nutrition and fitness articles.
     After the client has done logging his food intake for the day and performed the suggested workout, he has to click the "Submit Daily Log" button. The daily food log of the client is stored and can be viewed via a calender.
 
 **Trainer**: A user who has logged in as a trainer will have the following features
-* A list of his/her clients is displayed when the trainer logs into his account. The trainer can select a particular client and provide them services.
+* A list of his/her clients is displayed when the trainer logs into his/her account. The trainer can select a particular client and provide them services.
 * For a particular client, the trainer can provide feedback on his/her respective food log.
 * The trainer can also generate a workout schedule for his client. This is done by tapping into the exercise database provided by "wger workout manager API" or "MyFitnessPal API". A trainer can generate a schedule for the following day only when the client submits his current day food log.
 
