@@ -21,6 +21,24 @@ The homepage of the application contains health, nutrition and fitness articles.
 * For a particular client, the trainer can provide feedback on his/her respective food log.
 * The trainer can also generate a workout schedule for his client. This is done by tapping into the exercise database provided by "wger workout manager API" or "MyFitnessPal API". A trainer can generate a schedule for the following day only when the client submits his current day food log.
 
+## Potential Domain Objects
+* Food Log
+* Workout Schedule
+* Client List
 
+## Potential Human Users
+* Client
+* Trainer
+* Admin
+* Anonymous user
+
+## Goals the Client could accomplish using LogDown
+* The client can keep an account of his calorie intake by maintaining a daily log and stay on track .
+* He recieves valuable workout schedules and other fitness tips from his trainer.
+* By knowing the calorie content in various food items, the client can make wise food choices and avoid junk food.
+
+## Goals the Trainer could accomplish using LogDown
+* The trainer can earn money without his actual physical presence.
+* Help clients live a more healthy and balanced life.
 
 
