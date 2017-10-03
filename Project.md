@@ -25,6 +25,7 @@ The homepage of the application contains health, nutrition and fitness articles.
 * Food Log
 * Workout Schedule
 * Client List
+* Feedback
 
 ## Potential Human Users
 * Client
@@ -46,9 +47,14 @@ The homepage of the application contains health, nutrition and fitness articles.
 * Obtain the motivation to lead a healthier life by exercising and eating nutritious food.
 
 ## Relations between the different users
-* A Client can be trained by only one Trainer.
+* A Client can be trained by only one Trainer.(many --> one)
 * A Client can message his/her Trainer.
-* A Trainer can have many Clients.
+* A Trainer can have many Clients.(one --> many)
 * A Trainer can message many clients
 
-
+## Relations among the different users and domain objects
+* A client can have a single food log for a particular day.(one --> one)
+* A Client can have a single workout schedule for a particular day.(one --> one)
+* A Client can have a single feedback given by the trainer.(one --> one)
+* A Trainer can have a Client List. 
+* A Trainer can provide feedback to many Clients.(one --> many)
