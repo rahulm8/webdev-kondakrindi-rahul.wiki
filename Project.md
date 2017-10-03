@@ -41,4 +41,8 @@ The homepage of the application contains health, nutrition and fitness articles.
 * The trainer can earn money without his actual physical presence.
 * Help clients live a more healthy and balanced life.
 
+## Goals the Anonymous user could accomplish using LogDown
+* Keeping informed with the latest health and fitness trends.
+* Obtain the motivation to lead a healthier life by exercising and eating nutritious food.
+
 
