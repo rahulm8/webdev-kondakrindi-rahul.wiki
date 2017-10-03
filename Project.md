@@ -58,3 +58,7 @@ The homepage of the application contains health, nutrition and fitness articles.
 * A Client can have a single feedback given by the trainer.(one --> one)
 * A Trainer can have a Client List. 
 * A Trainer can provide feedback to many Clients.(one --> many)
+
+## Relations among the domain objects
+* There can be only one feedback for a foodlog.(one --> one)
+* For one client list, there can be many feedbacks and workout schedules.(one --> many)
