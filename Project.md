@@ -1,6 +1,6 @@
 ## Problem Statement
 
-Research has shown that people tend to stick with their plans when they have written them down. Logging your work is a certain way to accomplish your goals. The single page application LogDown follows this line of thinking which allows its users to log the food items that they have consumed every day. Logging the food consumption allows the users to monitor their daily calorie consumption.
+Research has shown that people tend to stick with their plans when they have written them down. Logging your work is a certain way to accomplish your goals. The single page application LogDown follows this line of thinking. It allows the users to log the food items that they have consumed every day. Logging the food consumption allows the users to monitor their daily calorie consumption.
 
 ## Application Description
 
