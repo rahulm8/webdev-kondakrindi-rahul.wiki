@@ -7,6 +7,7 @@ Research has shown that people tend to stick with their plans when they have wri
 The LogDown Application is designed to cater to two types of users 
 * Client  
 * Trainer
+
 In addition to these two users, there is an anonymous user and an admin who has all the CRUD privilages.
 
 The homepage of the application contains health, nutrition and fitness articles. This is also the view for an anonymous user. On the homepage, there is an option to either Login or Register. A user of this application can register either as a client or trainer and option for making the selection is provided when a new user registers.
