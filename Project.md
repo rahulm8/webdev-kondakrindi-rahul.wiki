@@ -1,3 +1,18 @@
-# Problem Statement
+## Problem Statement
 
 Research has shown that people tend to stick with their plans when they have written them down. Logging your work is a certain way to accomplish your goals. The single page application LogDown follows this line of thinking which allows its users to log the food items that they have consumed every day. Logging the food consumption allows the users to monitor their daily calorie consumption.
+
+## Application Description
+
+The LogDown Application is designed to cater to two types of users 
+* Client  * Trainer
+In addition to these two users, there is an anonymous user and an admin who has all the CRUD privilages.
+
+The homepage of the application contains health, nutrition and fitness articles. This is also the view for an anonymous user. On the homepage, there is an option to either Login or Register. A user of this application can register either as a client or trainer and option for making the selection is provided when a new user registers.
+
+**Client**: A client user who has logged in will have the following features
+* The client can log in the food consumed in a day. He will be provided with sub categories like Breakfast, Lunch, Snacks and Dinner. He can search for a particular food item and a list of possible food items with their caloric information is provided. The client then selects the respective food item and logs it into his diary. If the client cannot find a particular food item he was looking for, a provision will be provided for him to add a custom food item whose caloric content he should know.
+
+
+
+
