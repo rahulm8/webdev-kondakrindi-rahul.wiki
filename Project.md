@@ -45,4 +45,10 @@ The homepage of the application contains health, nutrition and fitness articles.
 * Keeping informed with the latest health and fitness trends.
 * Obtain the motivation to lead a healthier life by exercising and eating nutritious food.
 
+## Relations between the different users
+* A Client can be trained by only one Trainer.
+* A Client can message his/her Trainer.
+* A Trainer can have many Clients.
+* A Trainer can message many clients
+
 
