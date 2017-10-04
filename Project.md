@@ -50,7 +50,7 @@ The homepage of the application contains health, nutrition and fitness articles.
 ## Relations between the different users
 * A Client can be trained by only one Trainer.(many --> one)
 * A Client can message his/her Trainer.
-* A Trainer can have many Clients.(one --> many)
+* A Trainer can train many Clients.(one --> many)
 * A Trainer can message many clients
 
 ## Relations among the different users and domain objects
