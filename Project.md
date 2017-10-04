@@ -8,17 +8,17 @@ The LogDown Application is designed to cater to two types of users
 * Client  
 * Trainer
 
-In addition to these two users, there is an anonymous user and an admin who has all the CRUD privilages.
+In addition to these two users, there is an anonymous user and an admin who has all the CRUD privileges.
 
-The homepage of the application contains health, nutrition and fitness articles. This is also the view for an anonymous user. On the homepage, there is an option to either Login or Register. A user of this application can register either as a client or trainer and option for making the selection is provided when a new user registers.
+The homepage of the application contains health, nutrition and fitness articles. This is also the view for an anonymous user. On the homepage, there is an option to either Login or Register. A user of this application can register either as a client or trainer. An option for making the selection is provided when a new user registers.
 
 **Client**: A client user who has logged in will have the following features
-* The client can log in the food consumed in a day. He will be provided with sub categories like Breakfast, Lunch, Snacks and Dinner. He can search for a particular food item and a list of matching food items with their caloric information is provided. The client then selects the respective food item and logs it into his diary. If the client cannot find a particular food item that he was looking for, a provision will be provided for him to add a custom food item whose caloric content he should know. The caloric content of a food item is provided by hitting the "MyFitnessPal API" or "Nutrionix API". 
+* The client can log in the food consumed in a day. He will be provided with subcategories like Breakfast, Lunch, Snacks, and Dinner. He can search for a particular food item and a list of matching food items with their caloric information is provided. The client then selects the respective food item and logs it into his diary. If the client cannot find a particular food item that he was looking for, a provision will be provided for him to add a custom food item whose caloric content he should know. The caloric content of a food item is provided by hitting the "MyFitnessPal API" or "Nutrionix API". 
 * The client also has a workout schedule which has been provided to him by the trainer. The client can follow this workout to accomplish his fitness goals.
-    After the client has done logging his food intake for the day and performed the suggested workout, he has to click the "Submit Daily Log" button. The daily food log of the client is stored and can be viewed via a calender.
+    After the client has done logging his food intake for the day and performed the suggested workout, he has to click the "Submit Daily Log" button. The daily food log of the client is stored and can be viewed via a calendar.
 
 **Trainer**: A user who has logged in as a trainer will have the following features
-* A list of his/her clients is displayed when the trainer logs into his/her account. The trainer can select a particular client and provide them services.
+* A list of his/her clients is displayed when the trainer logs into his/her account. The trainer can select a particular client and provide the services.
 * For a particular client, the trainer can provide feedback on his/her respective food log.
 * The trainer can also generate a workout schedule for his client. This is done by tapping into the exercise database provided by "wger workout manager API" or "MyFitnessPal API". A trainer can generate a schedule for the following day only when the client submits his current day food log.
 
@@ -35,8 +35,8 @@ The homepage of the application contains health, nutrition and fitness articles.
 * Anonymous user
 
 ## Goals the Client could accomplish using LogDown
-* The client can keep an account of his calorie intake by maintaining a daily log and stay on track .
-* He recieves valuable workout schedules and other fitness tips from his trainer.
+* The client can keep an account of his calorie intake by maintaining a daily log and stay on track.
+* He receives valuable workout schedules and other fitness tips from his trainer.
 * By knowing the calorie content in various food items, the client can make wise food choices and avoid junk food.
 
 ## Goals the Trainer could accomplish using LogDown
@@ -61,5 +61,6 @@ The homepage of the application contains health, nutrition and fitness articles.
 * A Trainer can provide feedback to many Clients.(one --> many)
 
 ## Relations among the domain objects
-* There can be only one feedback for a foodlog.(one --> one)
-* For one client list, there can be many feedbacks and workout schedules.(one --> many)
+* There can be only one feedback for a food log.(one --> one)
+* For one client list, there can be many feedbacks.(one --> many)
+* For one client list, there can be many workout schedules.(one --> many)
