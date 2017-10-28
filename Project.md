@@ -67,3 +67,4 @@ The homepage of the application contains health, nutrition and fitness articles.
 
 ## The UML Diagram for LogDown Application
 [uml_diagram](file:///home/rahul/Downloads/LogDown%20UML.pdf)
+link: file:///home/rahul/Downloads/LogDown%20UML.pdf
