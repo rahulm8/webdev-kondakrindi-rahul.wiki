@@ -64,3 +64,6 @@ The homepage of the application contains health, nutrition and fitness articles.
 * There can be only one feedback for a food log.(one --> one)
 * For one client list, there can be many feedbacks.(one --> many)
 * For one client list, there can be many workout schedules.(one --> many)
+
+## The UML Diagram for LogDown Application
+file:///home/rahul/Downloads/LogDown%20UML.pdf
