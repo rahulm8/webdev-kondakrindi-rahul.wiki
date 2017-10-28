@@ -66,5 +66,4 @@ The homepage of the application contains health, nutrition and fitness articles.
 * For one client list, there can be many workout schedules.(one --> many)
 
 ## The UML Diagram for LogDown Application
-(file:///home/rahul/Downloads/LogDown%20UML.pdf)
-[UML Diagram]([I'm an inline-style link](https://www.google.com))
+[UML Diagram](https://www.lucidchart.com/documents/embeddedchart/7635a689-a86e-4704-8fd0-589297a4e634)
