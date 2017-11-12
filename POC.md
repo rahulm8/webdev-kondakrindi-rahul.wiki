@@ -1,0 +1,2 @@
+Click this link to test the Nutrionix API which will be used to query the nutritional information of the respective food item.<br>
+[Proof of Concept] (https://webdev-kondakrindi-rahul.herokuapp.com/fitness)
