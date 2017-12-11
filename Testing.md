@@ -1,0 +1,1 @@
+**User searches for list of domain objects**: 
