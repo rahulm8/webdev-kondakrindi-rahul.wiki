@@ -23,5 +23,6 @@
 * A food item can also belong to several foodlogs.
 
 **Admin**:
-* Upon logging in as an admin, the admin can view the list of users(type: ROLE1).
-* He can then perform all the CRUD operations on the user.
+* Upon logging in as an admin, the admin has an option to view all the users in the database.
+* In the user list, he can select an existing user and either update its fields or delete the user entirely.
+
