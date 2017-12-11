@@ -1,1 +1,2 @@
 **User searches for list of domain objects**: 
+* A user of ROLE 1 views his profile page on logging in. From the profile page, he navigates to a list of food logs that have been created by him. All CRUD operations can be performed on food logs. Upon navigating inside a food log, the user can search and food items to his log. If he wants to add an item to the breakfast category, he will click the plus icon and then will be prompted to search and add the food item from Nutrionix API.
