@@ -1,3 +1,4 @@
+[LogDown Home Page](https://logdownproject.herokuapp.com/)
 **User searches for list of domain objects**: 
 * A user of ROLE 1 views his profile page on logging in. 
 * From the profile page, he navigates to a list of food logs that have been created by him. 
